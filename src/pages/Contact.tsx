@@ -4,15 +4,15 @@ import Layout from "@/components/Layout";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0 }
+  visible: { opacity: 1, y: 0 },
 };
 
 const staggerContainer = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.1 }
-  }
+    transition: { staggerChildren: 0.1 },
+  },
 };
 
 const Contact = () => {
@@ -21,19 +21,20 @@ const Contact = () => {
       {/* Hero Section */}
       <section className="py-24 md:py-32 gradient-hero">
         <div className="container-max mx-auto px-4 md:px-8">
-          <motion.div 
+          <motion.div
             className="max-w-3xl text-center mx-auto"
             initial="hidden"
             animate="visible"
             variants={fadeInUp}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-primary font-medium text-sm uppercase tracking-wider">Contact Us</span>
-            <h1 className="section-title mt-2 mb-6">
-              Get in Touch
-            </h1>
+            <span className="text-primary font-medium text-sm uppercase tracking-wider">
+              Contact Us
+            </span>
+            <h1 className="section-title mt-2 mb-6">Get in Touch</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Have questions or ready to book your appointment? We're here to help. Reach out to us through any of the channels below.
+              Have questions or ready to book your appointment? We're here to
+              help. Reach out to us through any of the channels below.
             </p>
           </motion.div>
         </div>
@@ -42,7 +43,7 @@ const Contact = () => {
       {/* Contact Content */}
       <section className="section-padding">
         <div className="container-max mx-auto max-w-3xl">
-          <motion.h2 
+          <motion.h2
             className="font-serif text-2xl font-semibold mb-8 text-center"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -51,15 +52,15 @@ const Contact = () => {
           >
             Contact Information
           </motion.h2>
-          
-          <motion.div 
+
+          <motion.div
             className="grid md:grid-cols-2 gap-6 mb-10"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
           >
-            <motion.div 
+            <motion.div
               variants={fadeInUp}
               className="flex items-start gap-4 bg-card rounded-2xl p-6 shadow-soft border border-border/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
@@ -68,11 +69,13 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Address</h4>
-                <p className="text-muted-foreground">Jimma Merkato, Abajifar Building</p>
+                <p className="text-muted-foreground">
+                  Jimma Merkato, Abajifar Building
+                </p>
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               variants={fadeInUp}
               className="flex items-start gap-4 bg-card rounded-2xl p-6 shadow-soft border border-border/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
@@ -81,13 +84,16 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Phone</h4>
-                <a href="tel:0910258787" className="text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="tel:0910258787"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
                   091 025 8787
                 </a>
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               variants={fadeInUp}
               className="flex items-start gap-4 bg-card rounded-2xl p-6 shadow-soft border border-border/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
@@ -96,13 +102,16 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Email</h4>
-                <a href="mailto:ahimadenhusen@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                <a
+                  href="mailto:ahimadenhusen@gmail.com"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
                   ahimadenhusen@gmail.com
                 </a>
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               variants={fadeInUp}
               className="flex items-start gap-4 bg-card rounded-2xl p-6 shadow-soft border border-border/50 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
@@ -112,7 +121,7 @@ const Contact = () => {
               <div>
                 <h4 className="font-semibold text-foreground mb-1">WhatsApp</h4>
                 <a
-                  href="https://wa.me/910258787"
+                  href="https://wa.me/251910258787"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors"
@@ -122,7 +131,7 @@ const Contact = () => {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               variants={fadeInUp}
               className="flex items-start gap-4 bg-card rounded-2xl p-6 shadow-soft border border-border/50 md:col-span-2 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
@@ -130,7 +139,9 @@ const Contact = () => {
                 <Clock className="w-6 h-6 text-primary-foreground" />
               </div>
               <div>
-                <h4 className="font-semibold text-foreground mb-1">Opening Hours</h4>
+                <h4 className="font-semibold text-foreground mb-1">
+                  Opening Hours
+                </h4>
                 <div className="text-muted-foreground text-sm space-y-1">
                   <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
                   <p>Saturday: 9:00 AM - 5:00 PM</p>
@@ -141,14 +152,17 @@ const Contact = () => {
           </motion.div>
 
           {/* CTA Button */}
-          <motion.div 
+          <motion.div
             className="text-center"
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            <a href="tel:0910258787" className="btn-book inline-flex items-center gap-2">
+            <a
+              href="tel:0910258787"
+              className="btn-book inline-flex items-center gap-2"
+            >
               <Phone className="w-5 h-5" />
               Call to Book
             </a>
